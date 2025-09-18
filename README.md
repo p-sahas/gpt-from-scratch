@@ -17,6 +17,32 @@ This project is an attempt to understand the inner workings of a GPT model by im
     *   Layer normalization
     *   Residual connections
 
+## How to Run
+
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/p-sahas/gpt-from-scratch.git
+    cd gpt-from-scratch
+    ```
+
+2.  **Install dependencies:**
+    It is recommended to use a virtual environment.
+    ```bash
+    pip install torch numpy jupyter
+    ```
+
+3.  **Run the models:**
+    *   **For the step-by-step Jupyter Notebook:**
+        ```bash
+        jupyter notebook gpt-dev.ipynb
+        ```
+    *   **To run the Python scripts directly:**
+        ```bash
+        python bigram.py
+        # or
+        python bigram_v2.py
+        ```
+
 ## Files
 
 *   `gpt-dev.ipynb`: A Jupyter Notebook containing the step-by-step development of the GPT model. This is the main file to follow along with the video.
@@ -36,5 +62,3 @@ A huge thank you to Andrej Karpathy for his clear and detailed explanation of th
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-
