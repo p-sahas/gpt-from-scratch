@@ -39,7 +39,9 @@ This project is an attempt to understand the inner workings of a GPT model by im
     *   **To run the Python scripts directly:**
         ```bash
         python bigram.py
-        # or
+        
+        # or, for the more advanced version:
+        # Note: This version is more computationally intensive and will take longer to run.
         python bigram_v2.py
         ```
 
